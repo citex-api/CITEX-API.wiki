@@ -16,7 +16,7 @@
 
 [Public API Endpoints](#public-api-endpoints)
 
-    1.[Fetch Exchange Infomation](#Fetch Exchange Infomation)
+    1.Fetch Exchange Infomation
     2.Fetch Tickers Data
     3.Fetch Orderbook Data
     4.Fetch Historical Trades Data
