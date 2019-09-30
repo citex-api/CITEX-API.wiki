@@ -44,6 +44,8 @@
 ```
 * `status`:Contract status. (trading:can trade. stopping:cannot trade)
 
+E.g. https://api.citex.co.kr/v1/exchangeInfo
+
 ## 2.	Fetch Tickers Data
 * `Request` 
 
@@ -68,6 +70,8 @@
 }
 ```
 * `vol`: trading volume starting at 00:00 utc-8.
+
+E.g. https://api.citex.co.kr/v1/alltickers
 
 ## 3.	Fetch Orderbook Data
 * `Request` 
@@ -97,6 +101,8 @@
 * `bids`:max 50 bids, order by desc
 * `asks`:max 50 asks, order by asc
 
+E.g. https://api.citex.co.kr/v1/depth?symbol=eth_btc (ETH-BTC's orderbook)
+
 ## 4.	Fetch Historical Trades Data
 * `Request` 
 
@@ -121,7 +127,9 @@
 ```
 * `Order`:The first record is the the most recent trade.
 
-## 5.	Fetch Candelstick Data
+E.g. https://api.citex.co.kr/v1/trades?symbol=eth_btc&size=50  (ETH-BTC's Historical Trades Data)
+
+## 5.	Fetch Candlestick Data
 * `Request` 
 
    GET /candles
@@ -144,3 +152,5 @@
 ```
 * Every list:timestamp, open, high, low, close, volume
 * The first record in lists is the most recent data
+
+E.g. https://api.citex.co.kr/v1/candles?symbol=eth_btc&type=1&size=10  (ETH-BTC's Candelstick Data for 1 min)
